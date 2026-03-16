@@ -9,10 +9,8 @@ This starter project gives you a local setup for:
 
 ## 1) Create your environment file
 
-Copy `.env.example` to `.env`:
+`.env`:
 
-```bash
-cp .env.example .env
 ```
 
 Then fill in your real values.
